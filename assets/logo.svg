@@ -1,0 +1,15 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="256" height="256" rx="56" fill="#0F172A"/>
+  <g filter="url(#a)">
+    <path d="M128 52c36 0 66 30 66 66 0 36-30 66-66 66s-66-30-66-66c0-4 0-8 .7-11.8" stroke="#6AA6FF" stroke-width="14" stroke-linecap="round"/>
+    <path d="M64 106c10-34 40-54 64-54" stroke="#2AD4B7" stroke-width="14" stroke-linecap="round"/>
+    <path d="M100 212c-10-10 4-28 28-28s38-18 28-28" stroke="#6AA6FF" stroke-width="12" stroke-linecap="round"/>
+  </g>
+  <defs>
+    <filter id="a" x="38" y="32" width="180" height="200" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+  </defs>
+</svg>
+
